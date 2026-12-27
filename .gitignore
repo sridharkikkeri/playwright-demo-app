@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.*
+*.log
+*.tsbuildinfo
+
+# Local tool files and test output
+.claude/
+.playwright-mcp/
+test-results/
+playwright-report/
