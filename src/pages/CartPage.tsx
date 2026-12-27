@@ -53,11 +53,7 @@ export const CartPage: React.FC = () => {
     0
   );
   const promoObj = appliedPromo ? PROMO_CODES[appliedPromo] : null;
-  const discount = promoObj
-    ? promoObj.type === 'percent'
-      ? subtotal * (promoObj.value / 100)
-      : Math.min(promoObj.value, subtotal)
-    : 0;
+  const discount = promoObj ? Math.min(promoObj.value, subtotal) : 0;
   const tax = (subtotal - discount) * 0.08;
   const total = Math.max(0, subtotal - discount + tax);
 
